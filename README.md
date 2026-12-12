@@ -1,6 +1,6 @@
 # Fine-tuning a small LLM with LoRA — Code Explainer
 
-This is my first fine-tuning project. I took a small model (Qwen 2.5 0.5B)
+This is my fine-tuning project. I took a small model (Qwen 2.5 0.5B)
 and trained it to do one job well: look at a code snippet and explain it in
 one plain sentence.
 
